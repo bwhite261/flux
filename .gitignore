@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Environment vars
+.env
+
+# OS
+.DS_Store
+
+# Build/output
+dist/
+build/
